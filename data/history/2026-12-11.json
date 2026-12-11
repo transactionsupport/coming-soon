@@ -1,0 +1,139 @@
+{
+  "updated": "2026-12-11",
+  "listings": [
+    {
+      "mls": "7113592",
+      "slug": "12719-w-nadine-way-peoria",
+      "address": "12719 W Nadine Way",
+      "city": "Peoria",
+      "zip": "85383",
+      "price": 580000,
+      "beds": 4,
+      "baths": 7,
+      "baths_detail": "4 full, 3 half",
+      "sqft": 2439,
+      "lot_sqft": "6,782",
+      "garage": "3",
+      "year_built": 2005,
+      "subdivision": "Vistancia Village A Parcel A33",
+      "area": "Peoria",
+      "on_market": "2027-01-06",
+      "agents": [
+        "Michelle Minik",
+        "Zander Minik"
+      ],
+      "photo": "20261209012313661402000000",
+      "remarks": "",
+      "about": "A two-story, 4-bedroom Spanish-style home built in 2005 in Vistancia, with about 2,439 sq ft and mountain views. It has a family room, a great room and a separate den/office, with vaulted and 9-ft+ ceilings. The kitchen has an island, non-laminate counters, an electric range and oven and a pantry, with formal dining plus a breakfast bar and breakfast room. The upstairs primary suite has a walk-in closet and a full bath with separate shower and tub, double vanity and private toilet room, and one bedroom is downstairs. Outside are a covered patio and synthetic turf front and back, and the 3-car tandem garage has cabinets and an EV charging station.",
+      "highlights": [
+        "Mountain views",
+        "3-car tandem garage with EV charging",
+        "Den/office plus family and great rooms",
+        "Bedroom downstairs; primary suite upstairs",
+        "Vistancia amenities: pool, spa, tennis, pickleball"
+      ],
+      "features": {
+        "Home type": "Single-family, Spanish style, two stories",
+        "Kitchen": "Kitchen island, non-laminate counters, electric range and oven, dishwasher, disposal, built-in microwave, refrigerator, pantry (partially updated)",
+        "Dining": "Formal dining, eat-in kitchen, breakfast bar, breakfast room",
+        "Primary suite": "Upstairs; walk-in closet; full bath with separate shower and tub, double vanity, private toilet room",
+        "Bedrooms": "Split floor plan; one bedroom downstairs",
+        "Other rooms": "Family room, great room, separate den/office",
+        "Interior": "Vaulted ceilings, 9+ ft flat ceilings, fire sprinkler system, owned water softener",
+        "Flooring": "Laminate, vinyl (partially updated)",
+        "Laundry": "Inside; washer and dryer included",
+        "Exterior": "Covered patio, block fence, synthetic grass front and back; adjacent to wash",
+        "Parking": "3-car tandem garage with cabinets, direct access, EV charging station",
+        "Cooling & heating": "Central air, ceiling fans, multi-zone; natural gas heat (updated)",
+        "Windows": "Solar screens, dual pane",
+        "Roof": "Tile",
+        "View": "Mountain views",
+        "Lot": "6,782 sq ft (0.156 acre)",
+        "HOA": "Yes (CCMC), $258 quarterly"
+      },
+      "community": "Vistancia: heated community pool and play pool, community spa, clubhouse/rec room, tennis, pickleball, playground, biking/walking paths",
+      "schools": [
+        [
+          "Elementary",
+          "Vistancia Elementary School (Peoria Unified School District)"
+        ],
+        [
+          "Middle",
+          "Vistancia Elementary School"
+        ],
+        [
+          "High",
+          "Liberty High School (Peoria Unified School District)"
+        ]
+      ],
+      "cinc_slug": "12719-w-nadine-way-coming-soon"
+    },
+    {
+      "mls": "7113719",
+      "slug": "27067-w-escuda-drive-buckeye",
+      "address": "27067 W Escuda Drive",
+      "city": "Buckeye",
+      "zip": "85396",
+      "price": 315000,
+      "beds": 3,
+      "baths": 2,
+      "baths_detail": "2 full",
+      "sqft": 1375,
+      "lot_sqft": "5,755",
+      "garage": "2",
+      "year_built": 2008,
+      "subdivision": "Sun City Festival Parcels K1 and 01",
+      "area": "Buckeye",
+      "on_market": "2027-01-07",
+      "agents": [
+        "Michelle Minik",
+        "Zander Minik"
+      ],
+      "photo": "20261209012443663027000000",
+      "remarks": "",
+      "about": "A single-level, 3-bedroom, 2-bath Del Webb \"Spirit\" model built in 2008 in the Sun City Festival age-restricted community. It has about 1,375 sq ft with a great room, a separate den/office and a split floor plan. The kitchen has granite counters, a gas range and oven, a pantry and reverse osmosis, and the dining area includes a breakfast bar and breakfast room. The primary suite has a walk-in closet and a bath with double vanity and private toilet room. Other features include 9-ft+ ceilings, no interior steps, a covered patio, desert landscaping with automatic irrigation, solar panels (lease assumption; see MLS) and a 2-car attached garage with cabinets.",
+      "highlights": [
+        "Single level with no interior steps",
+        "Separate den/office and great room",
+        "Granite kitchen with gas range and reverse osmosis",
+        "Solar panels (lease assumption; see MLS)",
+        "Sun City Festival amenities: pool, spa, golf, pickleball"
+      ],
+      "features": {
+        "Home type": "Single-family, ranch style, single level (Del Webb Spirit model)",
+        "Kitchen": "Granite counters, gas oven and range, dishwasher, disposal, built-in microwave, refrigerator, reverse osmosis, pantry",
+        "Dining": "Eat-in kitchen, breakfast bar, breakfast room",
+        "Primary suite": "Split floor plan; walk-in closet; 3/4 bath with double vanity and private toilet room",
+        "Other rooms": "Great room, separate den/office",
+        "Interior": "9+ ft flat ceilings, no interior steps, owned water softener and water purifier",
+        "Accessibility": "32in+ wide doors, bath grab bars, lever handles and faucets",
+        "Flooring": "Carpet, tile (partially updated)",
+        "Laundry": "Inside; washer and dryer included",
+        "Exterior": "Covered patio, wrought-iron fence, desert landscaping with automatic irrigation front and back",
+        "Parking": "2-car attached garage with cabinets and door opener",
+        "Cooling & heating": "Central air, ceiling fans, programmable thermostat; natural gas heat",
+        "Energy": "Solar panels (monthly lease assumption; see MLS); dual-pane low-E windows",
+        "Roof": "Tile",
+        "Lot": "5,755 sq ft (0.132 acre)",
+        "HOA": "Yes (SCF Community Assoc), $435 quarterly",
+        "Special conditions": "Age-restricted community (see MLS)"
+      },
+      "community": "Sun City Festival (age-restricted): heated community pool and spa, clubhouse/rec room, tennis, pickleball, golf, workout facility, media room, biking/walking paths",
+      "schools": [
+        [
+          "Elementary",
+          "Festival Foothills Elementary School (Wickenburg Unified District)"
+        ],
+        [
+          "Middle",
+          "Festival Foothills Elementary School"
+        ],
+        [
+          "High",
+          "Wickenburg High School (Wickenburg Unified District)"
+        ]
+      ],
+      "cinc_slug": "27067-w-escuda-drive-coming-soon"
+    }
+  ]
+}
