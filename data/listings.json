@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "listings": [
     {
       "mls": "7113592",
@@ -134,6 +134,73 @@
         ]
       ],
       "cinc_slug": "27067-w-escuda-drive-coming-soon"
+    },
+    {
+      "mls": "7114966",
+      "slug": "2117-n-120th-drive-avondale",
+      "address": "2117 N 120th Drive",
+      "city": "Avondale",
+      "zip": "85392",
+      "price": 420000,
+      "beds": 3,
+      "baths": 2,
+      "baths_detail": "2 full",
+      "sqft": 2169,
+      "lot_sqft": "8,840",
+      "garage": "3",
+      "year_built": 2006,
+      "subdivision": "Donatela 2 AMD",
+      "area": "Avondale",
+      "on_market": "2027-01-07",
+      "agents": [
+        "Michelle Minik",
+        "Zander Minik"
+      ],
+      "photo": "20261212032116158580000000",
+      "remarks": "",
+      "about": "A single-level, 3-bedroom, 2-bath ranch-style home built in 2006 by Standard Pacific in the Donatela II community of Avondale, with about 2,169 sq ft. It has a family room and a great room, 9-ft+ flat ceilings and a split floor plan. The kitchen has granite counters, an island, an electric cooktop, multiple ovens, a walk-in pantry and reverse osmosis, with an eat-in kitchen and breakfast bar. The primary suite has a walk-in closet and a full bath (updated in 2023) with separate shower and tub, double vanity, private toilet room and bidet. Outside are a covered patio, an RV gate, desert landscaping with synthetic grass in back and a 3-car tandem garage with cabinets, on an 8,840 sq ft lot that borders a common area.",
+      "highlights": [
+        "Single level on an 8,840 sq ft lot",
+        "3-car tandem garage plus RV gate",
+        "Granite kitchen with island and walk-in pantry",
+        "Primary bath updated in 2023",
+        "Borders common area; walking paths and playground nearby"
+      ],
+      "features": {
+        "Home type": "Single-family, ranch style, single level (Standard Pacific model 4504F)",
+        "Kitchen": "Granite counters, kitchen island, electric cooktop, multiple electric ovens, dishwasher, disposal, built-in microwave, refrigerator, reverse osmosis, walk-in pantry",
+        "Dining": "Eat-in kitchen, breakfast bar, dining in family room",
+        "Primary suite": "Split floor plan; walk-in closet; full bath with separate shower and tub, double vanity, private toilet room, bidet (bath updated 2023)",
+        "Bedrooms": "Walk-in closets in the primary and another bedroom",
+        "Other rooms": "Family room, great room",
+        "Interior": "9+ ft flat ceilings, owned water softener, soft water loop, owned security system",
+        "Accessibility": "Hallways 36in+ wide",
+        "Flooring": "Carpet, tile",
+        "Laundry": "Inside; washer and dryer included",
+        "Exterior": "Covered patio, wrought-iron and block fence, gravel/desert landscaping front and back, synthetic grass in back; borders common area",
+        "Parking": "3-car attached tandem garage with cabinets and door opener, RV gate, 2 slab spaces",
+        "Cooling & heating": "Central air, ceiling fans, programmable thermostat; natural gas heat",
+        "Windows": "Dual pane, low-E, vinyl frame, screens",
+        "Roof": "Tile",
+        "Lot": "8,840 sq ft (0.203 acre)",
+        "HOA": "Yes (Donatela II HOA), $84.50 monthly"
+      },
+      "community": "Donatela II: biking/walking paths, children's playground, near bus stop",
+      "schools": [
+        [
+          "Elementary",
+          "Canyon Breeze Elementary (Pendergast Elementary District)"
+        ],
+        [
+          "Middle",
+          "Canyon Breeze Elementary"
+        ],
+        [
+          "High",
+          "Westview High School (Tolleson Union High School District)"
+        ]
+      ],
+      "cinc_slug": "2117-n-120th-drive-coming-soon"
     }
   ]
 }
