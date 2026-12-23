@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-24",
   "listings": [
     {
       "mls": "7113592",
@@ -201,6 +201,74 @@
         ]
       ],
       "cinc_slug": "2117-n-120th-drive-coming-soon"
+    },
+    {
+      "mls": "7117551",
+      "slug": "7316-s-15th-drive-phoenix",
+      "address": "7316 S 15th Drive",
+      "city": "Phoenix",
+      "zip": "85041",
+      "price": 435000,
+      "beds": 4,
+      "baths": 3,
+      "baths_detail": "2 full, 1 half",
+      "sqft": 2626,
+      "lot_sqft": "7,150",
+      "garage": "3",
+      "year_built": 2006,
+      "subdivision": "The Manors at Baseline",
+      "area": "Phoenix",
+      "on_market": "2027-01-20",
+      "agents": [
+        "Michelle Minik",
+        "Jennifer Watson"
+      ],
+      "photo": "20261221172401746162000000",
+      "remarks": "Welcome home! This spacious 4-bedroom, 2.5-bath home offers plenty of room to live, relax, and entertain, featuring a desirable 3-car tandem garage and a generously sized backyard with endless possibilities for outdoor enjoyment.",
+      "about": "A two-story, 4-bedroom, 2.5-bath Santa Barbara/Tuscan-style home built in 2006 by Catalina in The Manors at Baseline, with about 2,626 sq ft and city and mountain views. It has a great room, a loft and a separate den/office. The kitchen has an island, laminate counters, an electric range and oven and a pantry, with formal dining plus an eat-in kitchen and breakfast bar. The upstairs primary suite has a walk-in closet and a full bath with separate shower and tub, double vanity and private toilet room. Recent updates include a new tile roof, a fully replaced heating and cooling system and a new water heater (all 2026), plus fresh exterior paint, stucco repairs and Ethernet wiring throughout. Outside are a covered patio, grass and gravel landscaping with automatic watering front and back, and a 3-car tandem garage on a 7,150 sq ft lot.",
+      "highlights": [
+        "New roof, HVAC and water heater (2026)",
+        "3-car tandem garage",
+        "Loft plus separate den/office",
+        "City and mountain views",
+        "Ethernet wiring throughout"
+      ],
+      "features": {
+        "Home type": "Single-family, Santa Barbara/Tuscan style, two stories",
+        "Kitchen": "Kitchen island, laminate counters, electric range and oven, dishwasher, disposal, built-in microwave, refrigerator, pantry",
+        "Dining": "Formal dining, eat-in kitchen, breakfast bar",
+        "Primary suite": "Upstairs; walk-in closet; full bath with separate shower and tub, double vanity, private toilet room",
+        "Bedrooms": "Walk-in closets in the primary and another bedroom",
+        "Other rooms": "Great room, loft, separate den/office",
+        "Flooring": "Carpet, laminate, tile",
+        "Laundry": "Inside, upstairs; washer hookup",
+        "Technology": "Ethernet wiring throughout; cable TV and high-speed internet available",
+        "Exterior": "Covered patio, block fence in back, grass and gravel landscaping front and back with automatic watering; fresh exterior paint and stucco repairs",
+        "Parking": "3-car attached tandem garage with direct access and door opener, 2 slab spaces",
+        "Cooling & heating": "Central air, ceiling fans; heat pump and natural gas heat (system replaced 2026)",
+        "Water heater": "Gas (new 2026)",
+        "Windows": "Dual pane",
+        "Roof": "Tile, concrete (replaced 2026)",
+        "View": "City and mountain views",
+        "Lot": "7,150 sq ft (0.164 acre)",
+        "HOA": "Yes (The Manors @Baseline), $94 monthly"
+      },
+      "community": "The Manors at Baseline, near 19th Ave & Baseline",
+      "schools": [
+        [
+          "Elementary",
+          "Ignacio Conchos School (Roosevelt Elementary District)"
+        ],
+        [
+          "Middle",
+          "Ignacio Conchos School"
+        ],
+        [
+          "High",
+          "Cactus Canyon High School (Phoenix Union High School District)"
+        ]
+      ],
+      "cinc_slug": "7316-s-15th-drive-coming-soon"
     }
   ]
 }
